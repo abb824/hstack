@@ -40,7 +40,7 @@ Full list: [`skills/hstack/principles.md`](skills/hstack/principles.md).
 ## Install
 
 ```bash
-claude plugin marketplace add <owner>/hstack
+claude plugin marketplace add abb824/hstack
 claude plugin install hstack@hstack
 ```
 
