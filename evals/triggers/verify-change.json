@@ -1,0 +1,46 @@
+{
+  "skill": "verify-change",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Verify PR 18 at its head SHA."
+    },
+    {
+      "lang": "en",
+      "prompt": "Is batch 5 really done? Run the frozen scenarios on the app."
+    },
+    {
+      "lang": "en",
+      "prompt": "Record a verdict for this branch before we land it."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Vérifie la PR 18."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Valide le lot 5 sur l'application."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Est-ce que c'est vraiment fini ? Joue les scénarios gelés."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Review PR 18 for code quality.",
+      "belongs_to": "review"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Vérifie que la préprod tourne sur la bonne version.",
+      "belongs_to": "deploy-check"
+    },
+    {
+      "lang": "en",
+      "prompt": "Make a verify skill for this repo.",
+      "belongs_to": "verify-app"
+    }
+  ]
+}

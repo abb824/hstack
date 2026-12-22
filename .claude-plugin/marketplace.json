@@ -1,0 +1,8 @@
+{
+  "name": "hstack",
+  "owner": { "name": "hstack contributors" },
+  "description": "hstack: a lean software-factory harness for Claude Code.",
+  "plugins": [
+    { "name": "hstack", "source": "./", "description": "Router, skills, playbooks, hooks and templates for agent-driven delivery.", "version": "0.2.0" }
+  ]
+}

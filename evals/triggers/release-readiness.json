@@ -1,0 +1,46 @@
+{
+  "skill": "release-readiness",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Prepare the release to staging."
+    },
+    {
+      "lang": "en",
+      "prompt": "Are we ready for staging? Give me the runbook and the release notes."
+    },
+    {
+      "lang": "en",
+      "prompt": "Diff the env vars between dev and staging before we promote."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Prépare la mise en préprod."
+    },
+    {
+      "lang": "fr",
+      "prompt": "On peut livrer ? Prépare la release et le script de démo."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Écris les notes de version et le runbook pour la mise en prod."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Check the deploy on dev.",
+      "belongs_to": "deploy-check"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Merge les PR vérifiées.",
+      "belongs_to": "land"
+    },
+    {
+      "lang": "en",
+      "prompt": "Bump the package version to 2.1.0.",
+      "belongs_to": null
+    }
+  ]
+}

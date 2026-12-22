@@ -1,0 +1,46 @@
+{
+  "skill": "fan-out",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Audit these 12 modules in parallel, one agent per module."
+    },
+    {
+      "lang": "en",
+      "prompt": "Split this into independent subtasks and spawn agents for them."
+    },
+    {
+      "lang": "en",
+      "prompt": "Parallelize the three batches that don't share files."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Lance des agents en parallèle pour vérifier chaque endpoint."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Découpe en sous-tâches et donne chacune à un sous-agent."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Parallélise les recherches sur ces quatre hypothèses."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Plan this feature as a series of PRs.",
+      "belongs_to": "plan-batches"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Fais une revue de la PR 9.",
+      "belongs_to": "review"
+    },
+    {
+      "lang": "en",
+      "prompt": "Explain how the worker pool in our code is implemented.",
+      "belongs_to": "understand"
+    }
+  ]
+}

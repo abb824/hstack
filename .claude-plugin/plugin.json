@@ -1,0 +1,8 @@
+{
+  "name": "hstack",
+  "displayName": "hstack",
+  "version": "0.2.0",
+  "description": "A lean software-factory harness for Claude Code: one router, small skills, playbooks from idea to production, with the human only at decision points. Divide and conquer, prove on the real artifact, keep context small.",
+  "license": "MIT",
+  "keywords": ["skills", "workflow", "orchestration", "subagents", "code-review", "deploy", "qa", "software-factory"]
+}

@@ -1,0 +1,46 @@
+{
+  "skill": "architect",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Before we code the multi-tenant change, sketch the data model and module boundaries."
+    },
+    {
+      "lang": "en",
+      "prompt": "What shape should the permissions table take? Give me two options and pick one."
+    },
+    {
+      "lang": "en",
+      "prompt": "This feature adds a migration and a new public endpoint. Design it before anyone writes code."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Conçois l'architecture du module de notifications avant de coder."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Quel modèle de données pour gérer les statuts des commandes ? Propose deux formes."
+    },
+    {
+      "lang": "fr",
+      "prompt": "On touche au schéma et au routage : fais d'abord le croquis des types et des interfaces."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "How does the current permissions check work?",
+      "belongs_to": "understand"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Découpe cette fonctionnalité en PR.",
+      "belongs_to": "plan-batches"
+    },
+    {
+      "lang": "en",
+      "prompt": "Rename this variable in utils.py.",
+      "belongs_to": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "batch": "batch-12",
+  "sha": "<integrated sha this plan was verified against>",
+  "preconditions": ["<everything the tester needs goes here, never in a side note>"],
+  "fixtures": ["FX-03"],
+  "tests": [
+    {
+      "id": "S-01",
+      "blocking": true,
+      "steps": ["…"],
+      "expected": "exact text or observable result",
+      "out_of_scope": "…"
+    }
+  ]
+}

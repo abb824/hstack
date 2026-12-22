@@ -1,0 +1,46 @@
+{
+  "skill": "review",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Review PR 12."
+    },
+    {
+      "lang": "en",
+      "prompt": "The batch is code-complete. Get a fresh reviewer on the diff."
+    },
+    {
+      "lang": "en",
+      "prompt": "Do a stage review of the four stacked PRs before deploy."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Relis la PR 12."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Fais une revue de code de ce lot."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Revue de code avant déploiement, s'il te plaît."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Verify PR 12 on the running app.",
+      "belongs_to": "verify-change"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Traite les commentaires de revue de la PR 12.",
+      "belongs_to": "babysit-pr"
+    },
+    {
+      "lang": "en",
+      "prompt": "Proofread my README for typos.",
+      "belongs_to": "write-clearly"
+    }
+  ]
+}

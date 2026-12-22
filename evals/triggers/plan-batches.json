@@ -1,0 +1,46 @@
+{
+  "skill": "plan-batches",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Plan this feature: split it into PRs in dependency order."
+    },
+    {
+      "lang": "en",
+      "prompt": "This scope is too big for one PR. Cut it into thin slices and name a pilot."
+    },
+    {
+      "lang": "en",
+      "prompt": "Make the batch plan for the reporting module."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Découpe en lots."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Fais le plan de cette fonctionnalité, un lot par PR."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Le périmètre est validé : découpe-le en tranches livrables dans l'ordre."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Spawn agents for these three batches.",
+      "belongs_to": "fan-out"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Conçois le modèle de données.",
+      "belongs_to": "architect"
+    },
+    {
+      "lang": "en",
+      "prompt": "Plan my week.",
+      "belongs_to": null
+    }
+  ]
+}

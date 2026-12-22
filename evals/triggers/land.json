@@ -1,0 +1,46 @@
+{
+  "skill": "land",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Merge the verified PRs of sprint 2."
+    },
+    {
+      "lang": "en",
+      "prompt": "Land the stack, bottom first."
+    },
+    {
+      "lang": "en",
+      "prompt": "Everything in this stage has a PASS verdict; merge it into develop."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Merge les PR validées."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Fusionne la pile de PR une fois vérifiées."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Les PR 14 à 17 sont vérifiées, intègre-les dans la branche de dev."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Fix the merge conflicts on PR 22.",
+      "belongs_to": "babysit-pr"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Vérifie la PR 14.",
+      "belongs_to": "verify-change"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Déploie en production.",
+      "belongs_to": null
+    }
+  ]
+}

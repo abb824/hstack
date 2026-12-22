@@ -1,0 +1,46 @@
+{
+  "skill": "catch-up",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "I'm back, catch me up."
+    },
+    {
+      "lang": "en",
+      "prompt": "Where are we? What do you need from me?"
+    },
+    {
+      "lang": "en",
+      "prompt": "Say that again in plain words, I didn't follow."
+    },
+    {
+      "lang": "fr",
+      "prompt": "On en est où ?"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Fais-moi le point sur ce qui a changé depuis ce matin."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Explique-moi simplement ce que tu viens de faire."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Pause here, I'll come back tomorrow.",
+      "belongs_to": "checkpoint"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Rédige les notes de version pour la préprod.",
+      "belongs_to": "release-readiness"
+    },
+    {
+      "lang": "en",
+      "prompt": "Summarize my commits from last week for my manager.",
+      "belongs_to": null
+    }
+  ]
+}

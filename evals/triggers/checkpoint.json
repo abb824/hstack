@@ -1,0 +1,46 @@
+{
+  "skill": "checkpoint",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Pause here, we'll continue tomorrow."
+    },
+    {
+      "lang": "en",
+      "prompt": "Pick up where we left off yesterday."
+    },
+    {
+      "lang": "en",
+      "prompt": "I'm going to let this run unattended overnight; set it up so it can resume."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Mets en pause, on reprend demain."
+    },
+    {
+      "lang": "fr",
+      "prompt": "On reprend : où en était le lot 5 ?"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Reprends là où tu t'étais arrêté avant le redémarrage."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Catch me up on what changed.",
+      "belongs_to": "catch-up"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Fais le plan des lots pour cette fonctionnalité.",
+      "belongs_to": "plan-batches"
+    },
+    {
+      "lang": "en",
+      "prompt": "Save this file.",
+      "belongs_to": null
+    }
+  ]
+}

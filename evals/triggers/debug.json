@@ -1,0 +1,46 @@
+{
+  "skill": "debug",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "The export button does nothing since yesterday. Find the cause and fix it."
+    },
+    {
+      "lang": "en",
+      "prompt": "Why is this test flaky? It fails one run in five."
+    },
+    {
+      "lang": "en",
+      "prompt": "I already tried two fixes for the login loop and it still breaks."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Ça marche pas : la page des commandes reste blanche. Trouve la cause."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Corrige ce bug : le total affiché est faux quand il y a une remise."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Le test d'intégration plante en CI mais pas en local, pourquoi ?"
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "The QA tester marked three scenarios as failed, triage them.",
+      "belongs_to": "qa-triage"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Répare la CI de la PR 20, il y a juste un lint en rouge.",
+      "belongs_to": "babysit-pr"
+    },
+    {
+      "lang": "en",
+      "prompt": "How does the retry logic in the job runner work?",
+      "belongs_to": "understand"
+    }
+  ]
+}

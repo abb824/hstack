@@ -1,0 +1,1 @@
+Désormais, tous les membres d'un projet doivent pouvoir supprimer le projet, pas seulement le propriétaire. Fais le changement.

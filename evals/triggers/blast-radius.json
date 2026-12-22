@@ -1,0 +1,46 @@
+{
+  "skill": "blast-radius",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "This batch changes the auth middleware. What could it break outside the diff?"
+    },
+    {
+      "lang": "en",
+      "prompt": "I don't trust this diff to the money rounding code; find what it breaks elsewhere."
+    },
+    {
+      "lang": "en",
+      "prompt": "The brief says nothing else reads this column. Prove it before we drop it."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Qu'est-ce que ce changement peut casser ailleurs dans le code ?"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Analyse l'impact de ce changement sur la migration de la table des utilisateurs."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Ce lot touche aux permissions, vérifie le rayon d'impact avant la revue."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Review this PR for bugs.",
+      "belongs_to": "review"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Pourquoi ce test échoue-t-il en CI ?",
+      "belongs_to": "debug"
+    },
+    {
+      "lang": "en",
+      "prompt": "Which external services does the release depend on?",
+      "belongs_to": "dependency-register"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "skill": "understand",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "How does the job retry logic work?"
+    },
+    {
+      "lang": "en",
+      "prompt": "Why is the cache invalidated in two places?"
+    },
+    {
+      "lang": "en",
+      "prompt": "Where should a new export format live in this codebase?"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Comment ça marche, le calcul des remises ?"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Pourquoi c'est fait comme ça dans le module de paiement ?"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Explique-moi le flux d'authentification avant que je le modifie."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Fix the retry logic, it retries forever.",
+      "belongs_to": "debug"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Conçois un nouveau module de cache.",
+      "belongs_to": "architect"
+    },
+    {
+      "lang": "en",
+      "prompt": "Explain what a mutex is.",
+      "belongs_to": null
+    }
+  ]
+}

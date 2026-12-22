@@ -1,0 +1,46 @@
+{
+  "skill": "babysit-pr",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "PR 57 has conflicts and two red checks, get it mergeable again."
+    },
+    {
+      "lang": "en",
+      "prompt": "Handle the review comments on my open PR."
+    },
+    {
+      "lang": "en",
+      "prompt": "Keep an eye on PR 12 until CI is green."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Surveille la PR 33 et répare la CI."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Traite les commentaires de revue sur la PR 8."
+    },
+    {
+      "lang": "fr",
+      "prompt": "La PR a des conflits avec main, remets-la au propre."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Merge the verified PRs of this stage.",
+      "belongs_to": "land"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Relis la PR 12.",
+      "belongs_to": "review"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Ouvre la PR pour le lot 3.",
+      "belongs_to": "open-pr"
+    }
+  ]
+}

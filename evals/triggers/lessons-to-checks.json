@@ -1,0 +1,46 @@
+{
+  "skill": "lessons-to-checks",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "This keeps happening: agents forget to run migrations. Make it impossible."
+    },
+    {
+      "lang": "en",
+      "prompt": "Run the retro for this stage and turn the repeated mistakes into checks."
+    },
+    {
+      "lang": "en",
+      "prompt": "Give me this week's numbers on reverts and failed verdicts."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Ça recommence : l'agent a encore modifié un fichier généré. Fais que ça n'arrive plus."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Fais la rétro du sprint et transforme les erreurs répétées en tests ou en lint."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Je t'ai déjà corrigé deux fois sur ce point, encode-le quelque part."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Fix this failing test.",
+      "belongs_to": "debug"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Fais-moi le point sur la semaine.",
+      "belongs_to": "catch-up"
+    },
+    {
+      "lang": "en",
+      "prompt": "Add a lint rule for import order to eslint config.",
+      "belongs_to": null
+    }
+  ]
+}

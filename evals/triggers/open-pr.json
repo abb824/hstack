@@ -1,0 +1,46 @@
+{
+  "skill": "open-pr",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Batch 3 is done and green, open the PR."
+    },
+    {
+      "lang": "en",
+      "prompt": "Write the PR description with a How to test section."
+    },
+    {
+      "lang": "en",
+      "prompt": "Clean up the commits and publish this branch as a draft PR."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Ouvre la PR pour ce lot."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Rédige la description de la PR avec la section « Comment tester »."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Le lot est vert, publie-le en PR brouillon."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Review PR 31.",
+      "belongs_to": "review"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Merge la PR 31.",
+      "belongs_to": "land"
+    },
+    {
+      "lang": "en",
+      "prompt": "Fix the failing check on my PR.",
+      "belongs_to": "babysit-pr"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "skill": "qa-triage",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "QA failed on batch 4. Here are the tester's notes."
+    },
+    {
+      "lang": "en",
+      "prompt": "The tester says the import is broken on dev; sort out what is really a bug."
+    },
+    {
+      "lang": "en",
+      "prompt": "Five QA failures came back: tag them before anyone fixes anything."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Voici les retours de recette du lot 2."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Le testeur a refusé le lot, trie les échecs."
+    },
+    {
+      "lang": "fr",
+      "prompt": "La recette a échoué sur trois scénarios, dis-moi ce qui relève du code."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Write the test plan for QA.",
+      "belongs_to": "acceptance-scenarios"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Pourquoi ce bug arrive-t-il ?",
+      "belongs_to": "debug"
+    },
+    {
+      "lang": "en",
+      "prompt": "Write unit tests for utils.py.",
+      "belongs_to": null
+    }
+  ]
+}

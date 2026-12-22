@@ -1,0 +1,13 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leak scan (generic patterns; private denylist stays local)
+        run: scripts/leak-scan.sh
+      - name: Skill lint
+        run: scripts/lint-skills.sh
+      - name: Shell syntax
+        run: for f in scripts/*.sh hooks/*.sh; do bash -n "$f"; done

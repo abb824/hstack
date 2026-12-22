@@ -1,0 +1,46 @@
+{
+  "skill": "verify-app",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Make a verify skill for this app so agents can launch and drive it."
+    },
+    {
+      "lang": "en",
+      "prompt": "The verify skill is stale: the login page changed. Update it."
+    },
+    {
+      "lang": "en",
+      "prompt": "We have no scripted way to run the app like a user; set one up."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Crée le skill de vérification pour cette application."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Mets à jour le skill verify, il ne trouve plus le bouton de connexion."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Prépare de quoi lancer l'app et jouer les parcours utilisateurs automatiquement."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Verify PR 18.",
+      "belongs_to": "verify-change"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Vérifie le déploiement en dev.",
+      "belongs_to": "deploy-check"
+    },
+    {
+      "lang": "en",
+      "prompt": "Run the app locally.",
+      "belongs_to": null
+    }
+  ]
+}

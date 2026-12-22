@@ -1,0 +1,181 @@
+{
+  "about": "Request -> expected first playbook of the hstack router (skills/hstack/SKILL.md table). 'expect' lists every acceptable answer.",
+  "cases": [
+    {
+      "id": "R01",
+      "lang": "en",
+      "request": "Fix the typo in the footer text of the settings page.",
+      "expect": [
+        "quick-change"
+      ]
+    },
+    {
+      "id": "R02",
+      "lang": "fr",
+      "request": "Change la valeur par défaut du timeout HTTP de 10 à 30 secondes dans la config.",
+      "expect": [
+        "quick-change"
+      ]
+    },
+    {
+      "id": "R03",
+      "lang": "en",
+      "request": "The client sent feedback: they want to filter orders by date range and export the result.",
+      "expect": [
+        "intake"
+      ]
+    },
+    {
+      "id": "R04",
+      "lang": "fr",
+      "request": "Nouvelle idée : permettre aux utilisateurs de commenter une tâche. Prends-la en charge.",
+      "expect": [
+        "intake"
+      ]
+    },
+    {
+      "id": "R05",
+      "lang": "en",
+      "request": "The agreed scope for the notifications feature is signed off; cut it into PRs.",
+      "expect": [
+        "plan"
+      ]
+    },
+    {
+      "id": "R06",
+      "lang": "fr",
+      "request": "Le lot 3 du plan est prêt à être construit, lance-le.",
+      "expect": [
+        "build-batch"
+      ]
+    },
+    {
+      "id": "R07",
+      "lang": "en",
+      "request": "Users say the dashboard shows yesterday's totals. Nobody knows why.",
+      "expect": [
+        "bug-fix"
+      ]
+    },
+    {
+      "id": "R08",
+      "lang": "fr",
+      "request": "Le calcul de la remise est faux sur certains paniers, on ne sait pas d'où ça vient.",
+      "expect": [
+        "bug-fix"
+      ]
+    },
+    {
+      "id": "R09",
+      "lang": "en",
+      "request": "PRs 21, 22 and 23 are verified. Get them onto dev.",
+      "expect": [
+        "integrate-and-deploy"
+      ]
+    },
+    {
+      "id": "R10",
+      "lang": "fr",
+      "request": "Les PR du sprint 2 sont validées, intègre et déploie en dev.",
+      "expect": [
+        "integrate-and-deploy"
+      ]
+    },
+    {
+      "id": "R11",
+      "lang": "en",
+      "request": "The QA tester finished their run on dev; here are the results.",
+      "expect": [
+        "qa-loop"
+      ]
+    },
+    {
+      "id": "R12",
+      "lang": "fr",
+      "request": "Voici les retours de recette du testeur sur le jalon 1.",
+      "expect": [
+        "qa-loop"
+      ]
+    },
+    {
+      "id": "R13",
+      "lang": "en",
+      "request": "We want to go to staging on Thursday. Get everything ready.",
+      "expect": [
+        "release"
+      ]
+    },
+    {
+      "id": "R14",
+      "lang": "fr",
+      "request": "Prépare la mise en préprod de la version validée.",
+      "expect": [
+        "release"
+      ]
+    },
+    {
+      "id": "R15",
+      "lang": "en",
+      "request": "How does the permission check decide who can edit a project?",
+      "expect": [
+        "investigate"
+      ]
+    },
+    {
+      "id": "R16",
+      "lang": "fr",
+      "request": "Pourquoi le cache est-il vidé à chaque connexion ?",
+      "expect": [
+        "investigate"
+      ]
+    },
+    {
+      "id": "R17",
+      "lang": "en",
+      "request": "Split the 2,000-line orders module into smaller files without changing behavior.",
+      "expect": [
+        "refactor"
+      ]
+    },
+    {
+      "id": "R18",
+      "lang": "fr",
+      "request": "On hésite entre un glisser-déposer et des boutons pour réordonner la liste. Montre-moi les deux.",
+      "expect": [
+        "prototype"
+      ]
+    },
+    {
+      "id": "R19",
+      "lang": "en",
+      "request": "I'm stopping for the night; leave things so an agent can resume tomorrow.",
+      "expect": [
+        "pause-resume"
+      ]
+    },
+    {
+      "id": "R20",
+      "lang": "fr",
+      "request": "L'itération 2 est terminée et on a refait deux fois la même erreur de migration. Fais le bilan.",
+      "expect": [
+        "retro"
+      ]
+    },
+    {
+      "id": "R21",
+      "lang": "fr",
+      "request": "Fais le ménage de la semaine : docs périmées, code dupliqué, flags morts.",
+      "expect": [
+        "gardening"
+      ]
+    },
+    {
+      "id": "R22",
+      "lang": "en",
+      "request": "Weekly cleanup: find stale instructions in CLAUDE.md and duplicated logic, no new features.",
+      "expect": [
+        "gardening"
+      ]
+    }
+  ]
+}

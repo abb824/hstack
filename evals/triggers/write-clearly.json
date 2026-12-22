@@ -1,0 +1,46 @@
+{
+  "skill": "write-clearly",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Rewrite this paragraph so a non-developer understands it."
+    },
+    {
+      "lang": "en",
+      "prompt": "Make this runbook clearer."
+    },
+    {
+      "lang": "en",
+      "prompt": "Write up the outage summary for the team, plain words."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Reformule ce message pour le client."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Rends ça plus clair, c'est trop technique."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Rédige un résumé de la livraison pour l'équipe."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Write the PR description for batch 2.",
+      "belongs_to": "open-pr"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Fais-moi le point.",
+      "belongs_to": "catch-up"
+    },
+    {
+      "lang": "en",
+      "prompt": "Write a function that parses CSV.",
+      "belongs_to": null
+    }
+  ]
+}

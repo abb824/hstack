@@ -1,0 +1,46 @@
+{
+  "skill": "hstack",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Use hstack: the client wants CSV export on every report page."
+    },
+    {
+      "lang": "en",
+      "prompt": "Run the factory on this feedback list and take it to dev."
+    },
+    {
+      "lang": "en",
+      "prompt": "Take this feature from idea to production."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Lance hstack sur cette demande : ajouter la gestion des équipes."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Prends cette demande : le client veut un tableau de bord des retards."
+    },
+    {
+      "lang": "fr",
+      "prompt": "De l'idée à la prod pour la nouvelle page d'accueil, avec les lots et la recette."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "What does this regex do?",
+      "belongs_to": null
+    },
+    {
+      "lang": "fr",
+      "prompt": "Corrige la faute de frappe dans le README.",
+      "belongs_to": null
+    },
+    {
+      "lang": "en",
+      "prompt": "Write the PR description for this branch.",
+      "belongs_to": "open-pr"
+    }
+  ]
+}

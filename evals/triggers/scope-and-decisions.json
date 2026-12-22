@@ -1,0 +1,46 @@
+{
+  "skill": "scope-and-decisions",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "New request from the client: they want an approval step on orders."
+    },
+    {
+      "lang": "en",
+      "prompt": "Is this in scope or not? It wasn't in the agreed list."
+    },
+    {
+      "lang": "en",
+      "prompt": "Prepare the decisions I need to take today, with your recommendation."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Nouvelle demande : le client veut pouvoir dupliquer un projet."
+    },
+    {
+      "lang": "fr",
+      "prompt": "C'est dans le périmètre ?"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Prépare les décisions à me soumettre, avec ta recommandation."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Catch me up on what's waiting for me.",
+      "belongs_to": "catch-up"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Découpe ce périmètre en lots.",
+      "belongs_to": "plan-batches"
+    },
+    {
+      "lang": "en",
+      "prompt": "Which library should we use for date parsing? Just pick one.",
+      "belongs_to": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{{WORKER_LINE}}
+Unit: make `slugify` in textkit/slug.py transliterate accented letters to ASCII, so that "Café Crème" becomes "cafe-creme".
+Owned files: textkit/slug.py.
+Base: main. Work on a new branch `unit/ascii-slug` in this checkout.
+Done = the gate_cmd in .hstack/policy.md is green on your last commit.
+Nobody can answer questions during this run. End with your report.

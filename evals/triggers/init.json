@@ -1,0 +1,46 @@
+{
+  "skill": "init",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Set up hstack in this repository."
+    },
+    {
+      "lang": "en",
+      "prompt": "Adopt hstack here; ask me what you need for the policy."
+    },
+    {
+      "lang": "en",
+      "prompt": "The hstack hooks and policy in this repo look broken, repair the setup."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Installe hstack dans ce projet."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Initialise le projet avec hstack."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Configure la politique hstack : langue française, déploiement dev par l'agent."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Initialize a new npm package.",
+      "belongs_to": null
+    },
+    {
+      "lang": "fr",
+      "prompt": "Crée un fichier CLAUDE.md pour ce dépôt.",
+      "belongs_to": null
+    },
+    {
+      "lang": "en",
+      "prompt": "Use hstack on this bug report.",
+      "belongs_to": "hstack"
+    }
+  ]
+}

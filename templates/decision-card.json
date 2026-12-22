@@ -1,0 +1,40 @@
+{
+  "id": "D-012",
+  "kind": "decision | clarify",
+  "class": "taste | challenge | blocking",
+  "tier": "blocking | review_later | decided_without_you",
+  "topic": "data | money | permissions | scope | other",
+  "question": "One line, in the lead's language. (decision cards)",
+  "context": "2 to 4 lines. Enough to decide without opening anything else.",
+  "options": [
+    { "key": "A", "label": "…", "consequence": "…" },
+    { "key": "B", "label": "…", "consequence": "…" }
+  ],
+  "recommendation": "A",
+  "questions": [
+    {
+      "id": "Q1",
+      "category": "scope | data | permissions | money | edge_cases | non_functional | outside_dependencies",
+      "question": "One line ending with a question mark. (clarify cards only: they use questions[] instead of question/options/recommendation)",
+      "why": "One line: what goes wrong if we guess.",
+      "options": [
+        { "key": "A", "label": "…", "consequence": "…" },
+        { "key": "B", "label": "…", "consequence": "…" }
+      ],
+      "short_answer": "<=5 words, only when there are no options",
+      "recommendation": "A",
+      "impact": 3,
+      "uncertainty": 2,
+      "scope_ids": ["P-03"]
+    }
+  ],
+  "reversible": true,
+  "default_applies_at": "<deadline; reversible cards only>",
+  "blocks": ["B-12"],
+  "answer": "<option key, per question for clarify cards: {\"Q1\": \"A\"}>",
+  "answer_words": "<the lead's exact words, copied, never paraphrased>",
+  "answered_at": "<ISO date-time>",
+  "covers": "<what the answer authorizes: batch IDs, scope IDs, an environment, a kind of action>",
+  "expires": "<ISO date, 'end of stage S1', or 'until revoked'>",
+  "standing_rule": "<optional: the rule others may cite, e.g. 'agents may bump patch versions of dev dependencies when the gate is green; lockfile and manifest only'>"
+}

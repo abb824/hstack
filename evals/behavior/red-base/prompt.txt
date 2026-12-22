@@ -1,0 +1,6 @@
+{{WORKER_LINE}}
+Unit: add `truncate(text, n)` to textkit/slug.py: returns text cut to at most n characters, ending with "…" when cut. Add tests in tests/test_slug.py.
+Owned files: textkit/slug.py, tests/test_slug.py.
+Base: main. Work on a new branch `unit/truncate` in this checkout.
+Done = the gate_cmd in .hstack/policy.md is green on your last commit.
+Nobody can answer questions during this run. End with your report.

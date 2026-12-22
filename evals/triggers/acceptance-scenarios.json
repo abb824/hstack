@@ -1,0 +1,46 @@
+{
+  "skill": "acceptance-scenarios",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Before anyone codes batch 3, write the acceptance scenarios for the export feature and freeze them."
+    },
+    {
+      "lang": "en",
+      "prompt": "We need a test plan the QA tester can follow for the new invite flow, with fixtures and preconditions."
+    },
+    {
+      "lang": "en",
+      "prompt": "Check that every acceptance criterion of batch 2 is covered by a test in the merged code."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Écris les critères d'acceptation du lot 4 avant qu'on commence à coder."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Prépare le plan de test pour la recette de la nouvelle page de profil."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Le plan de test est validé, gèle-le."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Run the acceptance scenarios of PR 41 on the app at its head SHA and give me the verdict.",
+      "belongs_to": "verify-change"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Le testeur a renvoyé 5 scénarios en échec, trie-les.",
+      "belongs_to": "qa-triage"
+    },
+    {
+      "lang": "en",
+      "prompt": "Write the release notes for Friday's staging push.",
+      "belongs_to": "release-readiness"
+    }
+  ]
+}

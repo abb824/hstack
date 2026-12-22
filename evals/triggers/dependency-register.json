@@ -1,0 +1,46 @@
+{
+  "skill": "dependency-register",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "List every external input this feature needs: env vars, secrets, third-party APIs, accounts."
+    },
+    {
+      "lang": "en",
+      "prompt": "Who provides what before we start the first batch?"
+    },
+    {
+      "lang": "en",
+      "prompt": "Before the release, check nothing depends on a value nobody owns."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Liste les dépendances externes de ce projet avec un responsable pour chacune."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Qui fournit quoi pour la mise en place du paiement ?"
+    },
+    {
+      "lang": "fr",
+      "prompt": "On attend des réponses du client et des accès : mets-les dans le registre."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "en",
+      "prompt": "Update the npm dependencies to their latest versions.",
+      "belongs_to": null
+    },
+    {
+      "lang": "fr",
+      "prompt": "Compare les variables d'environnement entre dev et préprod.",
+      "belongs_to": "release-readiness"
+    },
+    {
+      "lang": "en",
+      "prompt": "What could this change break?",
+      "belongs_to": "blast-radius"
+    }
+  ]
+}

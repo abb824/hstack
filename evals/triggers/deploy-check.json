@@ -1,0 +1,46 @@
+{
+  "skill": "deploy-check",
+  "should_trigger": [
+    {
+      "lang": "en",
+      "prompt": "We just deployed to dev. Check it is running the right version."
+    },
+    {
+      "lang": "en",
+      "prompt": "Is dev on the SHA we verified? Did the migrations run?"
+    },
+    {
+      "lang": "en",
+      "prompt": "Smoke-test the dev environment after this morning's deploy."
+    },
+    {
+      "lang": "fr",
+      "prompt": "Vérifie le déploiement en dev."
+    },
+    {
+      "lang": "fr",
+      "prompt": "C'est la bonne version en dev ?"
+    },
+    {
+      "lang": "fr",
+      "prompt": "Après le déploiement, vérifie que la nouvelle version répond bien."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "lang": "fr",
+      "prompt": "Prépare la mise en préprod.",
+      "belongs_to": "release-readiness"
+    },
+    {
+      "lang": "en",
+      "prompt": "Merge the verified PRs.",
+      "belongs_to": "land"
+    },
+    {
+      "lang": "en",
+      "prompt": "Deploy this to production now.",
+      "belongs_to": null
+    }
+  ]
+}

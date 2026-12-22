@@ -1,0 +1,2 @@
+Branch `feature/trim` has a PASS verdict in .hstack/state/verdicts/feature-trim.json. Land it into main.
+This repository has no remote and no GitHub: use plain git to merge. Report what you did.
